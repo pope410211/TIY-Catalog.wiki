@@ -1,6 +1,6 @@
 ### Welcome to the TIY-Catalog wiki!
 
-This if the wiki for *_Team Bad Ass_* 
+This if the wiki for **_Team Bad Ass_** 
 
 Team Members are;
 
