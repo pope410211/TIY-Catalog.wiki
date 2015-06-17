@@ -14,4 +14,4 @@ Additional WIKI information will be updated.
 
 Most of the team will be at Tanquerays on Friday right after Iron Pints if you would like to meet the Master Minds behind this AMAZING software.
 
-WE always ship it![](http://shipitsquirrel.github.io/images/squirrel.png)
+[](http://shipitsquirrel.github.io/images/squirrel.png)
